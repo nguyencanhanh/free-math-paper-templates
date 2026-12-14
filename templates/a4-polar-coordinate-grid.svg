@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>A4 Polar Coordinate Grid</title>
+  <rect width="210" height="297" fill="#ffffff"/>
+  <circle cx="105" cy="148.5" r="10" fill="none" stroke="rgb(212,227,245)" stroke-width="0.16"/>
+  <circle cx="105" cy="148.5" r="20" fill="none" stroke="rgb(173,199,230)" stroke-width="0.25"/>
+  <circle cx="105" cy="148.5" r="30" fill="none" stroke="rgb(212,227,245)" stroke-width="0.16"/>
+  <circle cx="105" cy="148.5" r="40" fill="none" stroke="rgb(173,199,230)" stroke-width="0.25"/>
+  <circle cx="105" cy="148.5" r="50" fill="none" stroke="rgb(212,227,245)" stroke-width="0.16"/>
+  <circle cx="105" cy="148.5" r="60" fill="none" stroke="rgb(173,199,230)" stroke-width="0.25"/>
+  <circle cx="105" cy="148.5" r="70" fill="none" stroke="rgb(212,227,245)" stroke-width="0.16"/>
+  <circle cx="105" cy="148.5" r="80" fill="none" stroke="rgb(173,199,230)" stroke-width="0.25"/>
+  <line x1="20" y1="148.5" x2="190" y2="148.5" stroke="rgb(38,56,87)" stroke-width="0.4"/>
+  <line x1="22.896" y1="126.5" x2="187.104" y2="170.5" stroke="rgb(212,227,245)" stroke-width="0.14"/>
+  <line x1="31.388" y1="106" x2="178.612" y2="191" stroke="rgb(173,199,230)" stroke-width="0.22"/>
+  <line x1="44.896" y1="88.396" x2="165.104" y2="208.604" stroke="rgb(212,227,245)" stroke-width="0.14"/>
+  <line x1="62.5" y1="74.888" x2="147.5" y2="222.112" stroke="rgb(173,199,230)" stroke-width="0.22"/>
+  <line x1="83" y1="66.396" x2="127" y2="230.604" stroke="rgb(212,227,245)" stroke-width="0.14"/>
+  <line x1="105" y1="63.5" x2="105" y2="233.5" stroke="rgb(38,56,87)" stroke-width="0.4"/>
+  <line x1="127" y1="66.396" x2="83" y2="230.604" stroke="rgb(212,227,245)" stroke-width="0.14"/>
+  <line x1="147.5" y1="74.888" x2="62.5" y2="222.112" stroke="rgb(173,199,230)" stroke-width="0.22"/>
+  <line x1="165.104" y1="88.396" x2="44.896" y2="208.604" stroke="rgb(212,227,245)" stroke-width="0.14"/>
+  <line x1="178.612" y1="106" x2="31.388" y2="191" stroke="rgb(173,199,230)" stroke-width="0.22"/>
+  <line x1="187.104" y1="126.5" x2="22.896" y2="170.5" stroke="rgb(212,227,245)" stroke-width="0.14"/>
+</svg>
